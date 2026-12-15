@@ -12,15 +12,24 @@
 
 ## 运行
 
-项目已经准备好了 `.venv`：
+需要 Python 3.10 或更高版本（开发环境为 Python 3.13）。
+
+首次使用请在项目根目录创建虚拟环境并安装依赖：
+
+```bat
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+安装完成后启动：
 
 ```bat
 .venv\Scripts\python.exe main.py
 ```
 
-也可以直接双击 `run.bat`（不会显示控制台窗口）。
+也可以直接双击 `run.bat`（使用 `.venv` 中的 `pythonw.exe`，不会显示控制台窗口）。
 
-如需在别的环境安装依赖：
+如果不想使用虚拟环境，也可以在已安装依赖的 Python 环境中运行：
 
 ```bat
 python -m pip install -r requirements.txt
@@ -84,13 +93,13 @@ main.py                 程序入口
 app/main_window.py      主界面
 app/color_popup.py      颜色弹窗与取色器宿主
 app/group_row.py        色组行
-app/widgets.py          通用控件、屏幕取色、放大镜、删除提示
+app/widgets.py          通用控件、屏幕取色、放大镜、图片按钮
 app/magnifier.py        放大镜设置弹窗、奇数倍率换算、范围常量
 app/solver.py           透明层参数拟合
 app/colors.py           颜色转换与亮度判断
 app/hex_style.py        十六进制代码的四种显示格式
 app/theme.py            字体、配色与排版常量
 app/storage.py          关闭时保存、启动时恢复的本地状态
-state.json              自动生成的工作状态（可删除）
-assets/                 原设计提供的字体与图标
+state.json              自动生成的本地状态（可删除，已被 .gitignore 忽略）
+assets/                 原设计提供的字体与图标（licenses/ 内为字体许可）
 ```
