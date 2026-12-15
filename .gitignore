@@ -1,0 +1,40 @@
+# Python 字节码与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 环境变量 / 密钥
+.env
+.env.*
+!.env.example
+
+# 本地运行状态（含个人色组、结果与设置，自动生成）
+state.json
+state.json.tmp
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 打包与构建产物
+build/
+dist/
+*.egg-info/
+
+# 日志
+*.log
